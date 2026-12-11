@@ -1,0 +1,207 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "title",
+      "type": "text",
+      "x": 220,
+      "y": 20,
+      "width": 520,
+      "height": 35,
+      "text": "Email Multi-Agent Architecture (LangGraph + MCP + AWS)",
+      "fontSize": 24,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e"
+    },
+    {
+      "id": "box_mail",
+      "type": "rectangle",
+      "x": 40,
+      "y": 100,
+      "width": 170,
+      "height": 70,
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeColor": "#1971c2"
+    },
+    {
+      "id": "txt_mail",
+      "type": "text",
+      "x": 55,
+      "y": 120,
+      "width": 140,
+      "height": 30,
+      "text": "Ethereal Email\n(IMAP / SMTP)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e"
+    },
+    {
+      "id": "box_start",
+      "type": "rectangle",
+      "x": 260,
+      "y": 100,
+      "width": 170,
+      "height": 70,
+      "backgroundColor": "#d0bfff",
+      "fillStyle": "solid",
+      "strokeColor": "#6741d9"
+    },
+    {
+      "id": "txt_start",
+      "type": "text",
+      "x": 275,
+      "y": 120,
+      "width": 140,
+      "height": 30,
+      "text": "start_node\n(Custom Mail MCP)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e"
+    },
+    {
+      "id": "box_orch",
+      "type": "rectangle",
+      "x": 480,
+      "y": 100,
+      "width": 180,
+      "height": 70,
+      "backgroundColor": "#ffec99",
+      "fillStyle": "solid",
+      "strokeColor": "#f08c00"
+    },
+    {
+      "id": "txt_orch",
+      "type": "text",
+      "x": 495,
+      "y": 120,
+      "width": 150,
+      "height": 30,
+      "text": "orchestrator\n(Structured Output)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e"
+    },
+    {
+      "id": "box_agents",
+      "type": "rectangle",
+      "x": 430,
+      "y": 220,
+      "width": 280,
+      "height": 80,
+      "backgroundColor": "#b2f2bb",
+      "fillStyle": "solid",
+      "strokeColor": "#2f9e44"
+    },
+    {
+      "id": "txt_agents",
+      "type": "text",
+      "x": 445,
+      "y": 235,
+      "width": 250,
+      "height": 50,
+      "text": "Parallel Category Agents (Send)\nsupport | sales | billing | refund\n(+ Local Policy RAG: rag.py)",
+      "fontSize": 15,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e"
+    },
+    {
+      "id": "box_reply",
+      "type": "rectangle",
+      "x": 480,
+      "y": 350,
+      "width": 180,
+      "height": 70,
+      "backgroundColor": "#d0bfff",
+      "fillStyle": "solid",
+      "strokeColor": "#6741d9"
+    },
+    {
+      "id": "txt_reply",
+      "type": "text",
+      "x": 495,
+      "y": 370,
+      "width": 150,
+      "height": 30,
+      "text": "reply_node\n(Mail MCP + RAG)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e"
+    },
+    {
+      "id": "box_jira",
+      "type": "rectangle",
+      "x": 240,
+      "y": 350,
+      "width": 190,
+      "height": 70,
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeColor": "#e03131"
+    },
+    {
+      "id": "txt_jira",
+      "type": "text",
+      "x": 255,
+      "y": 370,
+      "width": 160,
+      "height": 30,
+      "text": "jira_node\n(Atlassian MCP -> KAN)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e"
+    },
+    {
+      "id": "box_db",
+      "type": "rectangle",
+      "x": 40,
+      "y": 350,
+      "width": 160,
+      "height": 70,
+      "backgroundColor": "#e9ecef",
+      "fillStyle": "solid",
+      "strokeColor": "#495057"
+    },
+    {
+      "id": "txt_db",
+      "type": "text",
+      "x": 55,
+      "y": 370,
+      "width": 130,
+      "height": 30,
+      "text": "save_to_db_node\n(emails.db)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e"
+    },
+    {
+      "id": "box_obs",
+      "type": "rectangle",
+      "x": 40,
+      "y": 470,
+      "width": 670,
+      "height": 60,
+      "backgroundColor": "#fff3bf",
+      "fillStyle": "solid",
+      "strokeColor": "#f08c00"
+    },
+    {
+      "id": "txt_obs",
+      "type": "text",
+      "x": 60,
+      "y": 488,
+      "width": 630,
+      "height": 25,
+      "text": "Observability & Infra: LangSmith | Prometheus (/metrics) | Evals | Locust | AWS CDK / AgentCore",
+      "fontSize": 15,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e"
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

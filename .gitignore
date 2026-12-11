@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+emails.db
+.bedrock_agentcore.yaml
+cdk.out/
+.env
