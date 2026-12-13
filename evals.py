@@ -116,6 +116,13 @@ def run_graph_target(inputs: dict) -> dict:
 
 
 if __name__ == "__main__":
+    import json
+
+    with open("golden_dataset.json") as f:
+        golden_examples = json.load(f)
+
+    print(f"Loaded {len(golden_examples)} golden examples from golden_dataset.json")
+
     # Example: run LangSmith evaluation against a dataset named "email-eval-dataset"
     evaluate(
         run_graph_target,
